@@ -13,3 +13,7 @@ git clone https://github.com/HerrShabi/route-tickets ~/.claude/skills/route-tick
 ## Use
 
 Split your work into tickets (any tracker, including plain Markdown files), then run `/route-tickets`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
